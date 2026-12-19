@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: Twids Gear
+## Notes: Switch sets with your talents. Review new gear, manage included slots and skip temporary items.
+## Author: Twids
+## Version: 1.3.0
+## IconTexture: 132607
+## SavedVariablesPerCharacter: TwidsGearDB
+
+Equipment.lua
+Operations.lua
+Tooltips.lua
+Windows.lua
+TwidsGear.lua
